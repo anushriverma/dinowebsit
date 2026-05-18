@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dino Discovery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="page-home">
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">🦕</span>
+      <div>
+        <h1>Dino Discovery</h1>
+        <p>Earthy dinosaur knowledge for curious explorers.</p>
+      </div>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="user-login.html">User Login</a>
+      <a href="admin-login.html">Admin Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Ancient Earth</p>
+        <h2>Discover dinosaurs with a calm, natural style.</h2>
+        <p class="hero-copy">Learn the names, stories, and images of dinosaurs in a warm, readable format. Browse freely or use the admin panel to keep the facts fresh.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#dinosaurs">Explore Dinosaurs</a>
+          <a class="button button-secondary" href="admin-login.html">Admin Panel</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Tyrannosaurus_bataar_USNM_21369_2010.jpg" alt="Tyrannosaurus rex illustration" />
+      </div>
+    </section>
+
+    <section class="intro-grid" id="dinosaurs">
+      <article class="intro-card">
+        <h3>Easy reading</h3>
+        <p>Descriptions are short and clear so you can scan dinosaur facts fast.</p>
+      </article>
+      <article class="intro-card">
+        <h3>Beautiful Earth tones</h3>
+        <p>A palette of warm browns, moss greens, and soft sand highlights the prehistoric theme.</p>
+      </article>
+      <article class="intro-card">
+        <h3>Admin editing</h3>
+        <p>Admins can update names, descriptions, and pictures directly from the dashboard.</p>
+      </article>
+    </section>
+
+    <section class="dino-gallery">
+      <h2>Featured Dinosaurs</h2>
+      <div id="dino-grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Designed for dinosaur fans and explorers. Admin edits persist in your browser.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
